@@ -1,0 +1,18 @@
+{
+  "name": "小自在 · 少纠结，轻提醒",
+  "short_name": "小自在",
+  "description": "极简低负担个人生活决策与轻提醒助手",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F7F5F0",
+  "theme_color": "#3F6A58",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
